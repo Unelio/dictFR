@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Terminal=false
+Categories=Education;
+Name=Dictionnaire
+Comment=Rechercher des définitions
+Icon=/usr/local/share/dictFR/dictFR.png
+Exec=/usr/local/bin/dictFR
+StartupWMClass=DictFR
